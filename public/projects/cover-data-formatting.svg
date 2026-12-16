@@ -1,0 +1,50 @@
+<svg width="800" height="460" viewBox="0 0 800 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="460" rx="20" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="798" height="458" rx="19" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="48" y="54" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2">SAMPLE PROJECT 02 • SPREADSHEET FORMATTING</text>
+
+  <rect x="48" y="84" width="704" height="324" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="84" width="704" height="46" rx="16" fill="#F1F5F9"/>
+  <rect x="70" y="97" width="124" height="20" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-opacity="0.45"/>
+  <text x="82" y="111" fill="#0F766E" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Excel Table (Ctrl+T)</text>
+  <rect x="206" y="97" width="94" height="20" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="219" y="111" fill="#475569" font-family="system-ui, sans-serif" font-size="11">₹ Currency</text>
+  <rect x="312" y="97" width="106" height="20" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="325" y="111" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Filter &amp; Sort ▼</text>
+
+  <rect x="68" y="148" width="664" height="36" rx="6" fill="#1E3A8A"/>
+  <text x="86" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Invoice ID</text>
+  <text x="190" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Date</text>
+  <text x="305" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Product</text>
+  <text x="505" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Revenue</text>
+  <text x="632" y="170" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Status</text>
+
+  <rect x="68" y="190" width="664" height="38" rx="4" fill="#FFFFFF"/>
+  <text x="86" y="213" fill="#1E3A8A" font-family="monospace" font-size="12" font-weight="700">INV-2401</text>
+  <text x="190" y="213" fill="#475569" font-family="system-ui, sans-serif" font-size="12">02 Feb 2026</text>
+  <text x="305" y="213" fill="#1E293B" font-family="system-ui, sans-serif" font-size="12">LaserJet Pro Printer</text>
+  <text x="505" y="213" fill="#1E293B" font-family="monospace" font-size="12" font-weight="600">₹74,000</text>
+  <rect x="628" y="199" width="70" height="20" rx="10" fill="#CCFBF1"/>
+  <text x="649" y="213" fill="#0F766E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Paid</text>
+
+  <rect x="68" y="232" width="664" height="38" rx="4" fill="#F8FAFC"/>
+  <text x="86" y="255" fill="#1E3A8A" font-family="monospace" font-size="12" font-weight="700">INV-2402</text>
+  <text x="190" y="255" fill="#475569" font-family="system-ui, sans-serif" font-size="12">05 Feb 2026</text>
+  <text x="305" y="255" fill="#1E293B" font-family="system-ui, sans-serif" font-size="12">Ergonomic Mesh Chair</text>
+  <text x="505" y="255" fill="#1E293B" font-family="monospace" font-size="12" font-weight="600">₹98,400</text>
+  <rect x="628" y="241" width="70" height="20" rx="10" fill="#CCFBF1"/>
+  <text x="649" y="255" fill="#0F766E" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Paid</text>
+
+  <rect x="68" y="274" width="664" height="38" rx="4" fill="#FFFFFF"/>
+  <text x="86" y="297" fill="#1E3A8A" font-family="monospace" font-size="12" font-weight="700">INV-2404</text>
+  <text x="190" y="297" fill="#475569" font-family="system-ui, sans-serif" font-size="12">12 Feb 2026</text>
+  <text x="305" y="297" fill="#1E293B" font-family="system-ui, sans-serif" font-size="12">27-Inch IPS Monitor</text>
+  <text x="505" y="297" fill="#1E293B" font-family="monospace" font-size="12" font-weight="600">₹99,000</text>
+  <rect x="622" y="283" width="84" height="20" rx="10" fill="#DBEAFE"/>
+  <text x="634" y="297" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Processing</text>
+
+  <rect x="68" y="328" width="664" height="42" rx="6" fill="#EFF6FF" stroke="#1E3A8A" stroke-opacity="0.3"/>
+  <text x="86" y="354" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">SUBTOTAL ROW (Dynamic)</text>
+  <text x="505" y="354" fill="#0D9488" font-family="monospace" font-size="13" font-weight="700">₹5,58,700</text>
+  <text x="628" y="354" fill="#475569" font-family="system-ui, sans-serif" font-size="11">7 Sample Orders</text>
+</svg>

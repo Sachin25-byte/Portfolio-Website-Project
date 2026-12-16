@@ -1,0 +1,39 @@
+<svg width="800" height="460" viewBox="0 0 800 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="460" rx="20" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="798" height="458" rx="19" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="48" y="54" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2">SAMPLE PROJECT 04 • BUSINESS DATA ANALYSIS &amp; INSIGHTS</text>
+
+  <rect x="48" y="84" width="380" height="328" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="72" y="116" fill="#1E293B" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Quarterly Performance (Sample)</text>
+
+  <rect x="86" y="250" width="38" height="118" rx="6" fill="#1E3A8A"/>
+  <rect x="130" y="308" width="22" height="60" rx="4" fill="#0D9488"/>
+  <text x="104" y="390" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Q1</text>
+
+  <rect x="174" y="226" width="38" height="142" rx="6" fill="#1E3A8A"/>
+  <rect x="218" y="294" width="22" height="74" rx="4" fill="#0D9488"/>
+  <text x="192" y="390" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Q2</text>
+
+  <rect x="262" y="210" width="38" height="158" rx="6" fill="#1E3A8A"/>
+  <rect x="306" y="282" width="22" height="86" rx="4" fill="#0D9488"/>
+  <text x="280" y="390" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Q3</text>
+
+  <rect x="350" y="168" width="38" height="200" rx="6" fill="#1E3A8A"/>
+  <rect x="394" y="254" width="22" height="114" rx="4" fill="#0D9488"/>
+  <text x="368" y="390" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Q4</text>
+
+  <rect x="448" y="84" width="304" height="98" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.45"/>
+  <text x="468" y="114" fill="#0D9488" font-family="system-ui, sans-serif" font-size="12" font-weight="700">TOP MARGIN LINE</text>
+  <text x="468" y="142" fill="#1E293B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Office Software • 34.0%</text>
+  <text x="468" y="164" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Highest profitability across product mix</text>
+
+  <rect x="448" y="198" width="304" height="98" rx="14" fill="#FFFFFF" stroke="#1E3A8A" stroke-opacity="0.35"/>
+  <text x="468" y="228" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">PEAK QUARTER GROWTH</text>
+  <text x="468" y="256" fill="#1E293B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">+36.8% Q4 vs Q1</text>
+  <text x="468" y="278" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Margin expanded 22.2% → 23.8%</text>
+
+  <rect x="448" y="312" width="304" height="100" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="468" y="342" fill="#0D9488" font-family="system-ui, sans-serif" font-size="12" font-weight="700">REGIONAL INSIGHT</text>
+  <text x="468" y="370" fill="#1E293B" font-family="system-ui, sans-serif" font-size="18" font-weight="700">West 34% • East ₹4,050 AOV</text>
+  <text x="468" y="392" fill="#475569" font-family="system-ui, sans-serif" font-size="11">Actionable summary included in workbook</text>
+</svg>

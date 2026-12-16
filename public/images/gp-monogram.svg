@@ -1,0 +1,13 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="48" fill="#0D1428"/>
+  <rect x="4" y="4" width="392" height="392" rx="44" stroke="url(#gpGrad)" stroke-width="3"/>
+  <defs>
+    <linearGradient id="gpGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <text x="200" y="232" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="128" font-weight="800" letter-spacing="-4">GP</text>
+  <text x="200" y="286" text-anchor="middle" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="4">DATA ANALYST</text>
+</svg>
